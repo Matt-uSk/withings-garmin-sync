@@ -1,0 +1,13 @@
+services:
+  withings-garmin-sync:
+    image: ghcr.io/matt-usk/withings-garmin-sync:latest
+    container_name: withings-garmin-sync
+    restart: unless-stopped
+    volumes:
+      - ./data:/data                       # tokens, sync position, logs
+    environment:
+      - WITHINGS_CLIENT_ID=your_client_id
+      - WITHINGS_CLIENT_SECRET=your_client_secret
+      # Must match the callback URL of your Withings app
+      - WITHINGS_CALLBACK_URI=http://localhost:5000/callback
+      - SYNC_INTERVAL=7200                 # seconds between two syncs
