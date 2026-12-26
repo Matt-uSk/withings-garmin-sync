@@ -59,6 +59,10 @@ docker exec withings-garmin-sync python sync_daemon.py --since 2026-01-01T00:00:
 - Container `unhealthy`: no sync has succeeded for 3 cycles. The logs say which account to reconnect.
 - The `data` folder gives access to your accounts: never share it.
 
+## Support
+
+This project is free. If it helps you, you can buy me a coffee on **[Ko-fi](https://ko-fi.com/mattusk)** ☕ — thank you!
+
 ## Credits
 
 Based on [withings-garmin-webhook-sync](https://github.com/robburke/withings-garmin-webhook-sync) by Rob Burke (MIT) and [python-garminconnect](https://github.com/cyberjunky/python-garminconnect). MIT license.
